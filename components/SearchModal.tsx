@@ -47,6 +47,12 @@ export function SearchModal({
   const dialogRef = useRef<HTMLDialogElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
+  const closeModal = useCallback(() => {
+    setOpen(false);
+    setQuery("");
+    setSelectedIndex(0);
+  }, []);
+
   // Open/close native dialog
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -57,8 +63,6 @@ export function SearchModal({
       requestAnimationFrame(() => inputRef.current?.focus());
     } else {
       dialog.close();
-      setQuery("");
-      setSelectedIndex(0);
     }
   }, [open]);
 
@@ -72,26 +76,30 @@ export function SearchModal({
       e.clientY < rect.top ||
       e.clientY > rect.bottom
     ) {
-      setOpen(false);
+      closeModal();
     }
-  }, []);
+  }, [closeModal]);
 
   // Close on native dialog cancel (Escape key)
   const handleDialogClose = useCallback(() => {
-    setOpen(false);
-  }, []);
+    closeModal();
+  }, [closeModal]);
 
   // Keyboard shortcut Ctrl+K / Cmd+K
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key === "k") {
         e.preventDefault();
-        setOpen((prev) => !prev);
+        if (open) {
+          closeModal();
+        } else {
+          setOpen(true);
+        }
       }
     };
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, []);
+  }, [open, closeModal]);
 
   // Filter items (title, tag, summary, content)
   const filtered = query.trim()
@@ -126,7 +134,7 @@ export function SearchModal({
   };
 
   const navigateToItem = (item: SearchItem) => {
-    setOpen(false);
+    closeModal();
     let href =
       item.type === "project"
         ? `/${lang}/projects/${item.slug}`

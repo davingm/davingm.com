@@ -22,7 +22,7 @@ const navItems = [
   { name: "Links", path: "links" },
 ];
 
-export function Header({ lang, site, currentPath = "", searchItems = [] }: HeaderProps) {
+export function Header({ lang, site, searchItems = [] }: HeaderProps) {
   return (
     <header className="pt-10 pb-8">
       <div className="flex items-center justify-between mb-2">
