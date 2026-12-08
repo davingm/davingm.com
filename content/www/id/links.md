@@ -1,12 +1,12 @@
 ---
 title: "Links"
 publishedAt: "2026-08-27 21:59:19"
-updatedAt: "2026-11-12T12:05:49+08:00"
+updatedAt: "2026-12-08T22:10:08+08:00"
 description: "Tautan teman diurutkan berdasarkan abjad nama."
 links:
   - name: "Nairha"
     desc: "Harum dan wangi"
-    url: "https://nairha.nlfts.dev"
+    url: "https://azusa.gg7.dev"
     avatar: "https://github.com/nairha.png"
     stack: "angular"
   - name: "Radiedtya"

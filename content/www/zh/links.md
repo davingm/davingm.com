@@ -1,12 +1,12 @@
 ---
 title: "Links"
 publishedAt: "2026-08-27 21:59:19"
-updatedAt: "2026-11-12T12:06:33+08:00"
+updatedAt: "2026-12-08T22:10:08+08:00"
 description: "按姓名字母顺序排列的友情链接。"
 links:
   - name: "Nairha"
     desc: "清香宜人"
-    url: "https://nairha.nlfts.dev"
+    url: "https://azusa.gg7.dev"
     avatar: "https://github.com/nairha.png"
     stack: "angular"
   - name: "Radiedtya"
