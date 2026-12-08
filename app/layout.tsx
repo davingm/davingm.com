@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     siteName: "Kin's Blog",
     images: [
       {
-        url: "https://cdn.davingm.com/og/ogimage-new.webp",
+        url: "/og/ogimage-new.webp",
         width: 1200,
         height: 630,
         alt: "Kin's Blog",
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Kin's Blog",
     description: "纯 SSG 静态博客，极简设计，专注内容与性能。",
-    images: ["https://cdn.davingm.com/og/ogimage-new.webp"],
+    images: ["/og/ogimage-new.webp"],
   },
 };
 
