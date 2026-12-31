@@ -11,6 +11,7 @@ export function Footer({ site }: { site: SiteConfig }) {
           width={2170}
           height={725}
           className="block h-auto w-full"
+          loading="eager"
           aria-hidden="true"
         />
       </div>

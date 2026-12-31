@@ -249,8 +249,11 @@ export function getAllAnimeEntries(lang: Language = "zh"): AnimeEntry[] {
       data.images.some((image: unknown) => typeof image !== "string" || !image.trim())) {
       throw new Error(`Anime images must contain between 1 and 5 paths in ${filePath}`);
     }
-    if (!Number.isInteger(data.rating) || data.rating < 0 || data.rating > 10) {
-      throw new Error(`Anime rating must be an integer from 0 to 10 in ${filePath}`);
+    if (typeof data.rating !== "number" ||
+      !Number.isInteger(data.rating * 2) ||
+      data.rating < 0 ||
+      data.rating > 10) {
+      throw new Error(`Anime rating must be from 0 to 10 in 0.5 increments in ${filePath}`);
     }
     if (!Number.isInteger(data.episodeDurationMinutes) ||
       data.episodeDurationMinutes < 20 || data.episodeDurationMinutes > 40) {

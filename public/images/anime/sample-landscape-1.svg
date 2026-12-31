@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="800" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#14213D"/>
+      <stop offset="1" stop-color="#F4A261"/>
+    </linearGradient>
+    <linearGradient id="hills" x1="800" y1="450" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#476C73"/>
+      <stop offset="1" stop-color="#172A3A"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1600v900H0z"/>
+  <circle cx="1190" cy="275" r="104" fill="#FFE3A3" fill-opacity=".9"/>
+  <path fill="#C77D65" d="m0 578 249-195 229 177 251-253 282 278 260-208 329 244v279H0z"/>
+  <path fill="url(#hills)" d="m0 674 260-150 205 151 272-153 236 128 276-209 351 233v226H0z"/>
+  <path fill="#14213D" fill-opacity=".8" d="m0 780 228-95 243 83 263-131 249 112 282-99 335 128v122H0z"/>
+</svg>
